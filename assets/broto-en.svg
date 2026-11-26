@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="190" viewBox="0 0 1040 190" role="img">
+<title>Broto Simplified architecture</title>
+<rect width="1040" height="190" fill="#101f32"/>
+<rect x="24" y="48" width="224" height="94" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="136" y="88" fill="#ffffff" text-anchor="middle" font-family="Arial,sans-serif" font-size="17">Mobile / PWA UI</text>
+<path d="M250 95h26m-7-5 7 5-7 5" fill="none" stroke="#72e0c8" stroke-width="2"/>
+<rect x="280" y="48" width="224" height="94" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="392" y="88" fill="#ffffff" text-anchor="middle" font-family="Arial,sans-serif" font-size="17">Domain and services</text>
+<path d="M506 95h26m-7-5 7 5-7 5" fill="none" stroke="#72e0c8" stroke-width="2"/>
+<rect x="536" y="48" width="224" height="94" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="648" y="88" fill="#ffffff" text-anchor="middle" font-family="Arial,sans-serif" font-size="17">APIs and</text>
+<text x="648" y="113" fill="#ffffff" text-anchor="middle" font-family="Arial,sans-serif" font-size="17">authentication</text>
+<path d="M762 95h26m-7-5 7 5-7 5" fill="none" stroke="#72e0c8" stroke-width="2"/>
+<rect x="792" y="48" width="224" height="94" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="904" y="88" fill="#ffffff" text-anchor="middle" font-family="Arial,sans-serif" font-size="17">Data and integrations</text>
+</svg>

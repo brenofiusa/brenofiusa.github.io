@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="480" viewBox="0 0 300 480" role="img">
+<title>Broto — Arquitetura</title>
+<rect width="300" height="480" fill="#101f32"/>
+<rect x="12" y="16" width="276" height="92" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="150" y="69" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#fff">Interface mobile / PWA</text>
+<path d="M150 109v24m-5-7 5 7 5-7" fill="none" stroke="#72e0c8" stroke-width="2"/>
+<rect x="12" y="134" width="276" height="92" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="150" y="187" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#fff">Domínio e serviços</text>
+<path d="M150 227v24m-5-7 5 7 5-7" fill="none" stroke="#72e0c8" stroke-width="2"/>
+<rect x="12" y="252" width="276" height="92" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="150" y="305" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#fff">APIs e autenticação</text>
+<path d="M150 345v24m-5-7 5 7 5-7" fill="none" stroke="#72e0c8" stroke-width="2"/>
+<rect x="12" y="370" width="276" height="92" rx="12" fill="#19324d" stroke="#72e0c8"/>
+<text x="150" y="423" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#fff">Dados e integrações</text>
+</svg>

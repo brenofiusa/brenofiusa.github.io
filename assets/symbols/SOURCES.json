@@ -1,0 +1,26 @@
+[
+  {
+    "file": "python.svg",
+    "owner": "Python Software Foundation",
+    "source": "https://www.python.org/community/logos/",
+    "asset": "https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/python-logo-only.svg",
+    "use": "Identify Python used in NEXO; unmodified mark",
+    "sha256": "baec8662a1461c2cacc326b54d2727cb2f1ce07ba02d00f5b826d035104f649f"
+  },
+  {
+    "file": "typescript.svg",
+    "owner": "Microsoft",
+    "source": "https://www.typescriptlang.org/branding/",
+    "asset": "https://www.typescriptlang.org/branding/typescript-design-assets.zip",
+    "use": "Original blue TS mark, identify TypeScript in Broto",
+    "sha256": "25e995fa85ae9ff6b5749f4ffeb21b2fe71d74e9b8d8db8eac4b9732cd9ef287"
+  },
+  {
+    "file": "codex.png",
+    "owner": "OpenAI",
+    "source": "Official installed OpenAI.Codex Windows package, Assets/Square44x44Logo.targetsize-96_altform-unplated.png",
+    "guidelines": "https://openai.com/brand/",
+    "use": "Identify Codex/OpenAI; no shape or colour change",
+    "sha256": "7c349007d1f804512541c6f028000c200373873867eded36182d91679297a0cb"
+  }
+]
