@@ -1,6 +1,6 @@
 # Portfólio de Breno Fiusa Lopes
 
-[Visitar o portfólio](https://brenofiusa123.github.io/) · [LinkedIn](https://www.linkedin.com/in/breno-fiusa-lopes-1513762bb/)
+[Visitar o portfólio](https://brenofiusa.github.io/) · [LinkedIn](https://www.linkedin.com/in/brenofiusa/)
 
 Site estático em português e inglês, com navegação direta, animações acessíveis, currículo público e três estudos de caso. Projetos desenvolvidos com assistência de IA; código comercial e dados operacionais permanecem privados.
 
